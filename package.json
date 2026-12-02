@@ -1,0 +1,1 @@
+{"description":"Aurora Ridge Grand Prix — a top-down 3-lap arcade racer against three AI drivers, built for make.fun's best racing game bounty.","license":"MIT","name":"aurora-ridge-grand-prix","private":true,"scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
